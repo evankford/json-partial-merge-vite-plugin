@@ -1,0 +1,13 @@
+{
+  "name": "json-partial-merge-vite-plugin",
+  "version": "1.0.0",
+  "description": "Use to merge partial JSON files during Vite build process. This can lower maintenance and DRY issues in JSON configs (built for Shopify theme development).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.2"
+}
