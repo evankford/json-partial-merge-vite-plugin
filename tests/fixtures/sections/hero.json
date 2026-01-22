@@ -1,0 +1,15 @@
+{
+  "name": "Hero Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Welcome"
+    },
+    {
+      "type": "partial",
+      "with": "responsiveVisibility"
+    }
+  ]
+}

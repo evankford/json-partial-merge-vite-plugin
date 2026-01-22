@@ -1,0 +1,16 @@
+[
+  {
+    "type": "text",
+    "id": "heading",
+    "label": "Heading"
+  },
+  {
+    "type": "text",
+    "id": "background_image",
+    "label": "Background Image"
+  },
+  {
+    "type": "partial",
+    "with": "responsiveVisibility"
+  }
+]

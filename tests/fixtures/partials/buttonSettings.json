@@ -1,0 +1,14 @@
+[
+  {
+    "type": "text",
+    "id": "button_text",
+    "label": "Button Text",
+    "default": "Click me"
+  },
+  {
+    "type": "url",
+    "id": "button_url",
+    "label": "Button URL",
+    "default": "#"
+  }
+]

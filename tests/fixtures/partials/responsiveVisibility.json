@@ -1,0 +1,24 @@
+[
+  {
+    "type": "header",
+    "content": "Visibility"
+  },
+  {
+    "type": "checkbox",
+    "id": "visible_large",
+    "label": "Large Screens",
+    "default": true
+  },
+  {
+    "type": "checkbox",
+    "id": "visible_medium",
+    "label": "Medium Screens",
+    "default": true
+  },
+  {
+    "type": "checkbox",
+    "id": "visible_small",
+    "label": "Small Screens",
+    "default": true
+  }
+]

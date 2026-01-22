@@ -1,0 +1,5 @@
+{
+  "type": "merge",
+  "directory": ".",
+  "except": ["settings_data.json", "settings_schema.json"]
+}

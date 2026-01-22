@@ -1,13 +1,56 @@
 {
-  "name": "json-partial-merge-vite-plugin",
-  "version": "1.0.0",
-  "description": "Use to merge partial JSON files during Vite build process. This can lower maintenance and DRY issues in JSON configs (built for Shopify theme development).",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "vite-plugin-json-partial-merge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Vite plugin for JSON partial/merge system - ideal for Shopify theme development",
+  "keywords": [
+    "vite",
+    "plugin",
+    "json",
+    "shopify",
+    "theme",
+    "partial",
+    "merge"
+  ],
+  "license": "MIT",
+  "author": "Evan Ford",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evanford/vite-plugin-json-partial-merge.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.18.2"
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "peerDependencies": {
+    "vite": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {
+    "@rollup/pluginutils": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/coverage-v8": "^1.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
 }

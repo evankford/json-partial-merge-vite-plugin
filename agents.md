@@ -9,8 +9,6 @@ This build system implements a custom JSON partial/include system for Shopify th
 1. **Partials**: Import reusable setting blocks with `{"type": "partial", "with": "name"}`
 2. **Directory Merge**: Combine multiple config files with `{"type": "merge", "directory": "path"}`
 
-**Status**: This system is **deprecated** and will be replaced with JSONC-to-JSON conversion in the future. Avoid adding new complex partial dependencies.
-
 ---
 
 ## Quick Reference
@@ -775,10 +773,6 @@ Verify the output matches the previous build.
 ### View expanded output
 
 Build the project and check `dist/sections/*.liquid` or `dist/config/settings_schema.json` to see fully expanded schemas.
-
-### Enable logging
-
-Uncomment debug code in `webpack.config.js` (lines 136-148) to log transformation steps.
 
 ### Common issues
 
